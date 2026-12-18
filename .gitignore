@@ -65,6 +65,10 @@ work_*/
 *_lib/
 sim_lib/
 obj_dir/
+# PDS 联合 ModelSim 仿真生成目录（fpga/sim/behav 等）
+sim/behav/
+behav/
+sim_out/
 
 # ------------------------------------------------------------
 # 3. Qt / CMake / C++ 构建产物

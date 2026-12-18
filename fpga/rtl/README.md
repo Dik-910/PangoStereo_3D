@@ -14,4 +14,4 @@
 | `m08_ethernet/` | 模块八 | 千兆以太网 UDP |
 | `common/` | 公共 | 同步器、FIFO 封装、复位同步等 |
 
-约定：一个模块一个目录、一个顶层文件；tb 放 `fpga/sim/tb/`，不放在 rtl 里。
+约定：一个模块一个目录、一个顶层文件，**tb 与该模块 RTL 放同一目录**（`tb_<模块>.v`，如 `m01_camera/tb_m01_camera.v`），便于 PDS 联合 ModelSim 时同一目录一起编译。`fpga/sim/` 只放 PDS 仿真流程生成的目录（如 `behav/`）与测试向量（`vectors/`）。

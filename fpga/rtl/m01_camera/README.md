@@ -11,7 +11,7 @@
 | `frame_counter.v` | 左 pclk 域帧号 `frame_id`：每个 `frame_start` 加 1（复位后为 0，首帧为 1） |
 | `stereo_sync_monitor.v` | clk 域：测左右 VSYNC 上升沿相位差，输出 `sync_err_clk / sync_err_max / sync_warn / sync_valid` |
 
-tb：`fpga/sim/tb/tb_m01_camera.v`（ModelSim 已验证 PASS）。
+tb：`tb_m01_camera.v`，与本模块 RTL 同目录（ModelSim 已验证 PASS）。
 
 ## 2. 顶层接口表（`m01_camera_top`）
 
@@ -64,7 +64,7 @@ pix_x     0 1 2 ... H_RES-1
 ```bash
 # ModelSim（-c 批处理；路径按实际安装位置）
 cd <临时目录>
-vlog  <repo>/fpga/rtl/m01_camera/*.v <repo>/fpga/sim/tb/tb_m01_camera.v
+vlog  <repo>/fpga/rtl/m01_camera/*.v        # 含 tb_m01_camera.v，同目录一起编译
 vsim -c -do "run -all; quit -f" tb_m01_camera
 ```
 

@@ -49,7 +49,7 @@ PangoStereo_3D/
 ├── fpga/                 # FPGA 工程（PDS）
 │   ├── rtl/              # 按模块划分的 Verilog 源码
 │   │   ├── common/       # 公共单元（同步器、FIFO 封装、复位同步等）
-│   │   ├── m01_camera/           # 模块一：时钟复位 + 双目采集 + 同步监测
+│   │   ├── m01_camera/           # 模块一：时钟复位 + 双目采集 + 同步监测（含 tb_m01_camera.v）
 │   │   ├── m02_memory/           # 模块二：DDR3 / BRAM 缓存与调度
 │   │   ├── m03_rectification/    # 模块三：实时极线校正
 │   │   ├── m04_stereo_match/     # 模块四：Census 立体匹配
@@ -58,7 +58,7 @@ PangoStereo_3D/
 │   │   ├── m07_target_detect/    # 模块七：目标 ROI 粗定位
 │   │   └── m08_ethernet/         # 模块八：千兆以太网 UDP
 │   ├── constraints/      # 管脚与时序约束
-│   ├── sim/              # testbench（tb/）与测试向量（vectors/）
+│   ├── sim/              # PDS 仿真生成目录（behav/，不入库）与测试向量（vectors/）；tb 与各模块 RTL 同目录
 │   ├── ip/               # IP 清单与说明（IP 核本体不入库，按厂商工具重建）
 │   └── scripts/          # 综合 / 实现 / 仿真 / 下载脚本
 ├── pc/                   # PC 上位机
