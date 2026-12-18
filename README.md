@@ -47,7 +47,8 @@ OV5640 左/右（DVP 8bit, YUV422 → 取 Y 作灰度）
 ```text
 PangoStereo_3D/
 ├── fpga/                 # FPGA 工程（PDS）
-│   ├── rtl/              # 按模块划分的 Verilog 源码
+│   ├── pds/              # PDS 工程入口 pango_stereo.pds（相对路径）+ 批处理脚本
+│   ├── rtl/              # 按模块划分的 Verilog 源码（tb 与模块同目录）
 │   │   ├── common/       # 公共单元（同步器、FIFO 封装、复位同步等）
 │   │   ├── m01_camera/           # 模块一：时钟复位 + 双目采集 + 同步监测（含 tb_m01_camera.v）
 │   │   ├── m02_memory/           # 模块二：DDR3 / BRAM 缓存与调度

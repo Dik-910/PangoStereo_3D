@@ -44,6 +44,15 @@ impl_*/
 *.fsdb
 *.wlf
 *.shm
+# PDS 工程生成目录（fpga/pds 下；pango_stereo.pds 本身要入库）
+fpga/pds/compile/
+fpga/pds/synthesize/
+fpga/pds/device_map/
+fpga/pds/place_route/
+fpga/pds/logbackup/
+fpga/pds/impl.tcl
+fpga/pds/multiseed_summary.csv
+fpga/pds/*.pds.bak
 # 约束/工程本地覆盖文件
 *.fdc.bak
 *.fdc.user
