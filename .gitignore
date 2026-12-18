@@ -1,0 +1,210 @@
+# ============================================================
+# PangoStereo 3D - .gitignore
+# 目标：不提交任何构建/综合/仿真产物、本地配置与个人环境文件。
+# 说明：PDS 不同版本输出目录名略有差异，以下规则以实际 PDS 输出为准，
+#       发现漏网文件直接在此追加并在 PR 中说明。
+# ============================================================
+
+# ------------------------------------------------------------
+# 1. Pango Design Suite（PDS）综合 / 实现 / 生成产物
+# ------------------------------------------------------------
+# 工程输出目录（按常见命名，以实际为准）
+work/
+work_*/
+db/
+db_*/
+synth/
+impl/
+impl_*/
+# 综合/实现/时序/功耗报告与日志
+*.log
+*.rpt
+*.srr
+*.srcs
+*.scm
+*.nlf
+*.ngc
+*.ngd
+*.pad
+*.pcf.bak
+*.bak
+*.tmp
+# 网表与比特流（比特流另由 Git LFS 管理，但默认不入库）
+*.bit
+*.sbit
+*.sof
+*.rbf
+*.bin
+*.mcs
+*.jed
+# 时序仿真中间文件
+*.sdf
+*.vcd
+*.vpd
+*.fsdb
+*.wlf
+*.shm
+# 约束/工程本地覆盖文件
+*.fdc.bak
+*.fdc.user
+# 下载工具缓存
+*.sta
+
+# ------------------------------------------------------------
+# 2. ModelSim / Questa 等仿真器本地文件
+# ------------------------------------------------------------
+transcript
+transcript.*
+vsim.wlf
+modelsim.ini
+work/
+work_*/
+*.mpf
+*.mpfbak
+*.do.bak
+*_lib/
+sim_lib/
+obj_dir/
+
+# ------------------------------------------------------------
+# 3. Qt / CMake / C++ 构建产物
+# ------------------------------------------------------------
+build/
+build-*/
+cmake-build-*/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*.moc
+*.qmlc
+*.jsc
+.qmake.stash
+Makefile
+Makefile.*
+*.pro.user
+*.pro.user.*
+*.cmake.user
+*.autosave
+
+# ------------------------------------------------------------
+# 4. IDE / 编辑器
+# ------------------------------------------------------------
+.vscode/
+.vs/
+.vsconfig/
+.idea/
+*.iml
+*.ipr
+*.iws
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+.history/
+
+# ------------------------------------------------------------
+# 5. 操作系统
+# ------------------------------------------------------------
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+Desktop.ini
+$RECYCLE.BIN/
+
+# ------------------------------------------------------------
+# 6. Python
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+build/
+dist/
+
+# ------------------------------------------------------------
+# 7. MATLAB / 仿真数据
+# ------------------------------------------------------------
+*.asv
+*.autosave
+slprj/
+codegen/
+*.slxc
+*.mlapps
+*.mat~
+*.fig~
+
+# ------------------------------------------------------------
+# 8. 本地配置（只保留 *.example.*）
+# ------------------------------------------------------------
+config/*.yaml
+!config/*.example.yaml
+config/*.yml
+!config/*.example.yml
+config/*.json
+!config/*.example.json
+config/*.env
+!config/*.example.env
+*.local
+*.local.*
+.env
+.env.*
+
+# ------------------------------------------------------------
+# 9. 内部交接文档 / 本地草稿（不入公共仓库）
+#    （内部文档放在仓库目录之外；若临时放入仓库，请归到以下路径/命名）
+# ------------------------------------------------------------
+docs/handover/
+docs/internal/
+*handover*
+*交接*
+
+# ------------------------------------------------------------
+# 10. 大体积中间数据（不提交；需要共享时走 Git LFS 或 Release 附件）
+# ------------------------------------------------------------
+fpga/sim/vectors/**/*.raw
+fpga/sim/vectors/**/*.yuv
+fpga/sim/vectors/**/*.bin
+tools/**/output/
+tools/**/outputs/
+pc/**/output/
+pc/**/outputs/
+*.avi
+*.mp4
+*.mkv
+*.mov
+*.bag
+*.pcap
+*.pcapng
