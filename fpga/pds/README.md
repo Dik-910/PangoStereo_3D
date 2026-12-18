@@ -9,7 +9,8 @@
 | `pango_stereo.pds` | PDS 工程文件（器件、设计文件、顶层、流程配置），**入库** |
 | `pango_stereo.tcl` | 从零重建工程的批处理脚本（会覆盖 `.pds`），**入库** |
 | `compile/ synthesize/ device_map/ place_route/ logbackup/` | PDS 运行生成物（**不入库**，`.gitignore` 已忽略），本地可查报告 |
-| `flow.log` `run.log` `impl.tcl` `multiseed_summary.csv` | 运行日志/脚本（**不入库**） |
+| `flow.log` `run.log` `pds.log` `stdout.log` `stderr.log` `impl.tcl` `multiseed_summary.csv` | 运行日志/脚本（**不入库**） |
+| `pango_sim_libraries/` `pango_stereo.pds.lock` `sim/`（含 `sim/behav/`） | PDS 联合 ModelSim 仿真生成物（**不入库**，`.gitignore` 已忽略） |
 
 ## 打开方式
 

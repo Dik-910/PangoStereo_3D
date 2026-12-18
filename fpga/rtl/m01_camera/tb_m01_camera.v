@@ -4,7 +4,8 @@
 // 位置：与 m01 的 RTL 同目录（fpga/rtl/m01_camera/），PDS 联合 ModelSim 时一起编译
 //
 // 测试内容（缩小参数以加快仿真，逻辑与 640×480 完全相同）：
-//   1. 左右两路各 8 帧，逐像素比对 DVP 数据 → l/r_pix_data 是否一致；
+//   1. 左右两路各 8 帧，各自与自己那路的期望图样 pat(cam,x,y) 逐像素比对
+//      （左 seed=0x3C、右 seed=0xA5，故意不同；l/r_pix_data 不要求相等）；
 //   2. 每帧像素数 = H_RES*V_RES（l/r_pixels_per_frame），且无越界（frame_bad=0）；
 //   3. frame_id 每帧 +1，最终 = 8；
 //   4. 相位注入：

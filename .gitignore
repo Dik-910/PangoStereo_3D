@@ -45,6 +45,13 @@ impl_*/
 *.wlf
 *.shm
 # PDS 工程生成目录（fpga/pds 下；pango_stereo.pds 本身要入库）
+fpga/pds/temp_projects/
+fpga/pds/sim/
+fpga/pds/pango_sim_libraries/
+fpga/pds/*.pds.lock
+fpga/pds/pds.log
+fpga/pds/stdout.log
+fpga/pds/stderr.log
 fpga/pds/compile/
 fpga/pds/synthesize/
 fpga/pds/device_map/
